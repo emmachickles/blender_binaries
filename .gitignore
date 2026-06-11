@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated frame sequences (reproducible from the scripts)
+/frames/
+/frames_*/
+
+# Legacy / superseded animations (the curated clay MP4s below are kept)
+/*.gif
+/j1013_animation_lcurve.mp4
+/j1013_animation_smoke5.gif
+/j1013_animation_lcurve_clay_topdown.mp4
+/*_smoke*.mp4
+/j1013_smoke_*.mp4
+
+# Large standalone render stills (reproducible; curated copies live in media/)
+/astro_render.png
+/j1013_render.png
+/j1013_ballistic.png
+/j1013_lcurve_fit.png
+/j1013_physics_render.png
+/j1013_debug.png
+/composite_preview.png
+/composite_preview_public.png
+/j1013_honesty_per_component.png
+/j1013_honesty_test.png
+/j1013_geometry_diagram.png
+/j1013_summary.png
+/j1013_comparison.png
