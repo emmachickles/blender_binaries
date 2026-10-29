@@ -52,7 +52,7 @@ def fit_params(n):
 
 def flags(n, p):
     f = []
-    if float(p["cfrac_spot"]) < 0: f.append("stream fraction < 0")
+    if float(p["cfrac_spot"]) < 0: f.append("spot pedestal < 0")
     if float(p["temp_disc"]) > 1e5: f.append(f"disc {float(p['temp_disc']):.0e} K".replace("e+0", "e").replace("e+", "e"))
     if float(p["temp_spot"]) > 1e5: f.append(f"spot {float(p['temp_spot']):.0e} K".replace("e+0", "e").replace("e+", "e"))
     if n == "UC_2024-02-11": f.append("file errors corrupt")
