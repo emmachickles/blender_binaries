@@ -1,0 +1,5 @@
+edge-on: max |camera dir in body frame - lcurve earth(phase)| = 2.2e-07
+measured donor angle -> phase' - phase: mean +0.0000, max |.| 0.0003
+spot flux along rendered line of sight vs lcurve spot curve at as rendered (phase): r = +0.997
+spot flux along rendered line of sight vs lcurve spot curve at mirrored (1 - phase): r = +0.565
+peak of rendered-LOS spot flux at frame phase 0.56; lcurve spot peak at 0.57

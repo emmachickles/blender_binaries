@@ -1,0 +1,5 @@
+frames_*/
+masks_*/
+comp_*/
+*.log
+__pycache__/

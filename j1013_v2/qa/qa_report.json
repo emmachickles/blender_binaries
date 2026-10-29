@@ -1,0 +1,163 @@
+{
+ "edgeon": {
+  "phase": {
+   "ok": true,
+   "n": 100,
+   "step_min": 0.009999999999999898,
+   "step_max": 0.010000000000000009,
+   "marker_ok": true
+  },
+  "motion": {
+   "ok": true,
+   "sil_donor_dev_max": 0.9867844167444612,
+   "sil_donor_d2_max": 2.432096203875524,
+   "sil_disc_d2_max": 0.9905514090786335,
+   "threshold_px": 6.85763128210552,
+   "overlap_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "bad": []
+  },
+  "frames": {
+   "ok": true,
+   "fg_min": 0.14930185185185185,
+   "fg_max": 0.20217962962962963,
+   "comp_diff_min": 1.1082762909968793,
+   "unique": 100
+  },
+  "exposure": {
+   "bg_patch_mean": 5.0,
+   "bg_patch_ptp": 0.0,
+   "bg_patch_std_max": 3.559026084010437,
+   "lc_pixels_changed_outside_markers_max": 0.0,
+   "ok": true
+  },
+  "gif": {
+   "ok": true,
+   "frames": 100,
+   "durations": [
+    100
+   ],
+   "loop": 0,
+   "MB": 4.89581,
+   "unique": 100,
+   "size": [
+    1224,
+    986
+   ],
+   "diff_median": 1.8161354551962774,
+   "diff_max": 2.1915145368492226,
+   "diff_max_frame": 92,
+   "diff_max_over_median": 1.2066911256971062,
+   "diff_seam": 2.074837761338477
+  },
+  "all_pass": true
+ },
+ "topdown": {
+  "phase": {
+   "ok": true,
+   "n": 100,
+   "step_min": 0.009999999999999898,
+   "step_max": 0.010000000000000009
+  },
+  "motion": {
+   "ok": true,
+   "sil_donor_dev_max": 0.3047461412364645,
+   "sil_donor_d2_max": 1.3649131656371392,
+   "sil_disc_d2_max": 0.23291253492043698,
+   "threshold_px": 5.250325738950114,
+   "overlap_frames": [],
+   "bad": []
+  },
+  "frames": {
+   "ok": true,
+   "fg_min": 0.170439,
+   "fg_max": 0.170504,
+   "comp_diff_min": 2.173305192014459,
+   "unique": 100
+  },
+  "exposure": {
+   "bg_patch_mean": 5.0,
+   "bg_patch_ptp": 0.0,
+   "bg_patch_std_max": 3.559026084010437,
+   "ok": true
+  },
+  "gif": {
+   "ok": true,
+   "frames": 100,
+   "durations": [
+    100
+   ],
+   "loop": 0,
+   "MB": 4.907225,
+   "unique": 100,
+   "size": [
+    1000,
+    862
+   ],
+   "diff_median": 2.281166860015468,
+   "diff_max": 2.4993035576179428,
+   "diff_max_frame": 94,
+   "diff_max_over_median": 1.0956250511201078,
+   "diff_seam": 2.281476411446249
+  },
+  "all_pass": true
+ }
+}

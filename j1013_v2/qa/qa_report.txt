@@ -1,0 +1,19 @@
+
+===== edgeon =====
+[1 phase] frames 100, step min/max 0.010000000000/0.010000000000 (incl. seam) -> PASS
+[1 phase] light-curve marker x == render phase for all frames -> PASS
+[2a motion, silhouettes] donor step median 27.4px (projected-centre max step 39.2px); max |step - projected step| 0.99px; max 2nd diff 2.43px; disc max 2nd diff 0.99px (threshold 6.9px) -> PASS
+[2b motion, delivered frames] donor/disc overlap on the sky in frames 0-14, 36-64, 86-99; outside those, max |visible donor step - projected| 1.59px, max 2nd diff donor 2.35px / disc 1.11px; frames over threshold outside overlap: none -> PASS
+[3 frames] foreground fraction 14.930%..20.218%; min consecutive diff 1.108/255; 100 unique composite frames -> PASS
+[4 exposure] background patch mean 5.00/255, range across frames 0.000; light-curve/residual panels: columns changed outside the two marker footprints = 0 (max over frames) -> PASS
+[5 GIF] /home/echickle/projects/ai-poster-2026/figures/poster_v4/clay_j1013_edgeon.gif: 1224x986, 100 frames, durations [100] ms, loop=0, 4.90 MB, 100 unique frames -> PASS
+[5 GIF] frame-difference series: median 1.82, max 2.19 at 92->93 (max/median 1.21); seam 99->0 2.07
+
+===== topdown =====
+[1 phase] frames 100, step min/max 0.010000000000/0.010000000000 (incl. seam) -> PASS
+[2a motion, silhouettes] donor step median 21.0px (projected-centre max step 21.3px); max |step - projected step| 0.30px; max 2nd diff 1.36px; disc max 2nd diff 0.23px (threshold 5.3px) -> PASS
+[2b motion, delivered frames] donor/disc overlap on the sky in frames none; outside those, max |visible donor step - projected| 0.34px, max 2nd diff donor 1.44px / disc 0.24px; frames over threshold outside overlap: none -> PASS
+[3 frames] foreground fraction 17.044%..17.050%; min consecutive diff 2.173/255; 100 unique composite frames -> PASS
+[4 exposure] background patch mean 5.00/255, range across frames 0.000 -> PASS
+[5 GIF] /home/echickle/projects/ai-poster-2026/figures/poster_v4/clay_j1013_topdown.gif: 1000x862, 100 frames, durations [100] ms, loop=0, 4.91 MB, 100 unique frames -> PASS
+[5 GIF] frame-difference series: median 2.28, max 2.50 at 94->95 (max/median 1.10); seam 99->0 2.28
