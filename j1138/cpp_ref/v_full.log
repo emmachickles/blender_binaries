@@ -1,0 +1,15 @@
+White dwarf's contribution = 1.57940234321e-09
+log10(g1 [cgs]) = 6.9819175652
+log10(g2 [cgs]) = 5.62091299296
+Vol-averaged r1 = 0.100646334569
+Vol-averaged r2 = 0.308681243746
+Written data to v_full.out
+
+--- stderr ---
+End of file reached.
+104 lines read from v_full.mod
+Number of points for star 1 (fine) = 825
+Number of points for star 2 (fine) = 30466
+Number of points for star 1 (coarse) = 825
+Number of points for star 2 (coarse) = 12724
+Number of points for the disc = 6493

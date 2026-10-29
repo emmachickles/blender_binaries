@@ -1,0 +1,9 @@
+__pycache__/
+frames_edgeon/
+frames_composite/
+test_frames/
+render.log
+# Kevin Burdge's lcurve_gpu, copied read-only from hypernova:/data/ZTFJ1539/New_LCURVE/lcurve-gpu (not ours to publish)
+lcurve-gpu/
+# ULTRACAM g photometry, copied from ~/projects/ATLASJ1138-5139/g.dat (not published here)
+cpp_ref/*.dat

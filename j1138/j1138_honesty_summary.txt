@@ -1,0 +1,5 @@
+ours vs lcurve_gpu : median |d| 0.0000%  max 0.0000%
+ours vs C++ lroche : median |d| 0.002%  max 0.587%  (1 free scale)
+  stars     share of total: ours 91.427%  C++ 91.424%  max |diff| 0.075% of total
+  disc+rim  share of total: ours  7.881%  C++  7.882%  max |diff| 0.009% of total
+  spot      share of total: ours  0.008%  C++  0.010%  max |diff| 0.547% of total
