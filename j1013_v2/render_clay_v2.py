@@ -18,9 +18,8 @@ Differences from ../j1013_render_lcurve_kurz.py (CLAY_MODE):
   * Writes a manifest.json with each frame's phase and the projected pixel
     position of the donor and accretor centres (for frame QA).
 
-Kept exactly as in the fit: donor Roche lobe, accretor, disc, disc rim, and
-the compact bright-spot patch (lcurve spot faces with flux > 10% of max;
-same trim as the earlier clay renders).
+Kept exactly as in the fit: donor Roche lobe, accretor, disc, disc rim.
+NOT drawn: the stream rod and the lcurve bright spot (render only; the light curve is the full model).
 
 Usage:
   /snap/bin/blender -b -P render_clay_v2.py -- <view: edgeon|topdown> <N> <out_dir> [samples] [k0 k1]
@@ -88,8 +87,10 @@ COMPS = [  # (object name, npz key, inflate, colour, pass index)
     ("Accretor", "star1", 2.2,  (0.93, 0.93, 0.96, 1.0), 2),
     ("Disc",     "disc",  1.6,  (0.92, 0.55, 0.28, 1.0), 3),
     ("Edge",     "edge",  1.5,  (0.85, 0.45, 0.22, 1.0), 3),
-    ("Spot",     "spot",  1.6,  (0.90, 0.30, 0.78, 1.0), 4),
 ]
+# The lcurve bright spot is NOT drawn (Emma, 2026-10-29: the magenta stick at the disc rim read as a
+# stream "rod"). Render only: the light curve shown is still the full lcurve model including the spot
+# (5.2% of the model flux on average, 14.6% at most).
 pivot = bpy.data.objects.new("Pivot", None)
 scene.collection.objects.link(pivot)
 pivot.location = (COM_X, 0.0, 0.0)

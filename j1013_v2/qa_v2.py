@@ -9,6 +9,7 @@ Checks, for every frame of each view:
   3 frames  : no blank frames (foreground fraction), no duplicate frames (consecutive diff > 0, unique hashes)
   4 exposure: static background patch identical in every frame; the static part of the light-curve panel
               (everything except the two phase markers) identical to frame 0
+  6 no rod  : no magenta spot pixels and nothing rendered outside the donor/disc silhouettes
   5 GIF     : 100 frames, every duration 100 ms, loop forever, < 6 MB; frame-difference series has no spikes
 Writes qa/qa_report.txt, qa/qa_report.json and qa/contact_<view>.png (all GIF frames, labelled).
 """
@@ -97,6 +98,17 @@ for view in ("edgeon", "topdown"):
     ok2 = ok2a and ok2b
     R["motion"] = dict(ok=bool(ok2), sil_donor_dev_max=float(sd["dev"].max()), sil_donor_d2_max=float(sd["d2"].max()),
                        sil_disc_d2_max=float(sk["d2"].max()), threshold_px=thr_d, overlap_frames=win.tolist(), bad=bad)
+    # 6 nothing but donor + disc: no magenta (spot) pixels, and no rendered pixel outside the (3-px dilated; the L1 cusp tip antialiases ~3 px past the AA-off Workbench silhouette)
+    # un-occluded donor/disc silhouettes -> no stick/rod anywhere (e.g. at L1 / the disc edge)
+    from scipy.ndimage import binary_dilation
+    mag = [int(((im[..., 3] > 0.5) & (im[..., 0] > 0.35) & (im[..., 2] > 0.3) & (im[..., 1] < 0.6 * im[..., 0])
+                & (im[..., 1] < 0.75 * im[..., 2])).sum()) for im in raw]
+    stray = [int(((im[..., 3] > 0.1) & ~binary_dilation(sil["donor"][k] | sil["disc"][k], iterations=3)).sum())
+             for k, im in enumerate(raw)]
+    ok6 = max(mag) == 0 and max(stray) == 0
+    R["only_donor_disc"] = dict(ok=bool(ok6), magenta_px_max=max(mag), stray_px_max=max(stray))
+    say(f"[6 no rod/spot] magenta pixels max {max(mag)}; pixels outside donor+disc silhouettes max {max(stray)} "
+        f"-> {'PASS' if ok6 else 'FAIL'}")
     # 3 blank / duplicate
     fg = np.array([(im[..., 3] > 0.5).mean() for im in raw])
     comp = [np.asarray(Image.open(os.path.join(HERE, f"comp_{view}", f"frame_{k:04d}.png")).convert("RGB"), dtype=np.int16) for k in range(N)]
@@ -162,7 +174,7 @@ for view in ("edgeon", "topdown"):
         sheet.paste(im.resize((tw, tht), Image.LANCZOS), (x, y + 22))
         dr.text((x + 4, y + 2), f"{k}  phase {ph[k]:.2f}", fill=(255, 255, 0), font=font)
     sheet.save(os.path.join(QA, f"contact_{view}.png"))
-    R["all_pass"] = bool(ok1 and ok2 and ok3 and ok4 and ok5)
+    R["all_pass"] = bool(ok1 and ok2 and ok3 and ok4 and ok5 and ok6)
     rep[view] = R
 json.dump(rep, open(os.path.join(QA, "qa_report.json"), "w"), indent=1, default=float)
 open(os.path.join(QA, "qa_report.txt"), "w").write("\n".join(lines) + "\n")
