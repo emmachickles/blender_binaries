@@ -1,0 +1,14 @@
+__pycache__/
+# regenerable renders / composites (render_*.sh, compose_*.py)
+frames_*/
+masks_*/
+comp_*/
+nights/frames_*/
+nights/masks_*/
+nights/comp/
+*.log
+_times_*.dat
+# data copies (not ours to publish here): per-night J1138 data + fits from ORCD, folded data arrays
+j1138_orcd/
+j1138/*.npz
+j1138/cpp/*.dat

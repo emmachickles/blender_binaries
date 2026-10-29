@@ -1,0 +1,10 @@
+[ucam] mesh vs lcurve_gpu (no opaque disc in either): median |d| 0.00000%  max 0.00002%
+[ucam] mesh + opaque flared disc vs C++ model file (1 free scale): median |d| 0.013%  max 0.279%
+[ucam]   (without the opaque-disc occultation: median 1.775%  max 7.576%)
+[ucam]   chi2 vs data: C++ model 262.0, our re-integration 262.6  (N = 200)
+[ucam]   visible flux shares (median over phase): accretor 0.00%  donor 22.45%  disc 6.26%  rim 65.98%  spot 1.01%  (accretor max 0.001%)
+[ls] mesh vs lcurve_gpu (no opaque disc in either): median |d| 0.00001%  max 0.00087%
+[ls] mesh + opaque flared disc vs C++ model file (1 free scale): median |d| 0.103%  max 2.080%
+[ls]   (without the opaque-disc occultation: median 1.763%  max 8.122%)
+[ls]   chi2 vs data: C++ model 1514.9, our re-integration 1567.9  (N = 1542)
+[ls]   visible flux shares (median over phase): accretor 0.00%  donor 26.04%  disc 7.18%  rim 61.45%  spot 0.70%  (accretor max 0.000%)

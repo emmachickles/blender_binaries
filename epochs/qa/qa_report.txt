@@ -1,0 +1,22 @@
+
+===== ucam =====
+[1 phase] frames 100, step min/max 0.010000000000/0.010000000000 (incl. seam) -> PASS
+[1 phase] light-curve marker x == render phase for all frames -> PASS
+[2a motion, silhouettes] donor step median 27.4px (projected-centre max step 39.2px); max |step - projected step| 0.97px; max 2nd diff 2.33px; disc max 2nd diff 0.98px (threshold 6.9px) -> PASS
+[2b motion, delivered frames] donor/disc overlap on the sky in frames 0-14, 36-64, 86-99; outside those, max |visible donor step - projected| 1.19px, max 2nd diff donor 2.36px / disc 3.24px; frames over threshold outside overlap: none -> PASS
+[6 no rod/spot] magenta pixels max 0; pixels outside donor+disc silhouettes max 0 -> PASS
+[3 frames] foreground fraction 14.933%..20.118%; min consecutive diff 1.126/255; 100 unique composite frames -> PASS
+[4 exposure] background patch mean 5.00/255, range across frames 0.000; light-curve/residual panels: columns changed outside the two marker footprints = 0 (max over frames) -> PASS
+[5 GIF] /home/echickle/projects/ai-poster-2026/figures/poster_v4/epoch_j1013_ucam.gif: 1224x936, 100 frames, durations [100] ms, loop=0, 4.55 MB, 100 unique frames -> PASS
+[5 GIF] frame-difference series: median 1.91, max 2.28 at 90->91 (max/median 1.19); seam 99->0 2.18
+
+===== ls =====
+[1 phase] frames 100, step min/max 0.010000000000/0.010000000000 (incl. seam) -> PASS
+[1 phase] light-curve marker x == render phase for all frames -> PASS
+[2a motion, silhouettes] donor step median 26.3px (projected-centre max step 37.8px); max |step - projected step| 1.09px; max 2nd diff 2.24px; disc max 2nd diff 0.82px (threshold 6.6px) -> PASS
+[2b motion, delivered frames] donor/disc overlap on the sky in frames 0-14, 36-64, 86-99; outside those, max |visible donor step - projected| 1.35px, max 2nd diff donor 2.21px / disc 1.31px; frames over threshold outside overlap: none -> PASS
+[6 no rod/spot] magenta pixels max 0; pixels outside donor+disc silhouettes max 0 -> PASS
+[3 frames] foreground fraction 13.435%..19.074%; min consecutive diff 0.906/255; 100 unique composite frames -> PASS
+[4 exposure] background patch mean 5.00/255, range across frames 0.000; light-curve/residual panels: columns changed outside the two marker footprints = 0 (max over frames) -> PASS
+[5 GIF] /home/echickle/projects/ai-poster-2026/figures/poster_v4/epoch_j1013_lightspeed.gif: 1224x936, 100 frames, durations [100] ms, loop=0, 4.55 MB, 100 unique frames -> PASS
+[5 GIF] frame-difference series: median 1.87, max 2.38 at 94->95 (max/median 1.27); seam 99->0 2.31

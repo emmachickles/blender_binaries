@@ -1,0 +1,15 @@
+UC_2023-03-08: parameters differing from UC_2023-03-08: none (reference)
+   N=646  chi2: lcurve_gpu 2508.1 | C++ lroche on this .fit 2491.6 | levmarq log 2491.6; max |gpu/C++ - 1| 0.80%  t0=60012.119175130 P=1660.9210 s slope=+0.00261 wavelength=477 nm  phase span -1.08..1.16
+UC_2023-03-10: parameters differing from UC_2023-03-08: ['slope', 't0']
+   N=466  chi2: lcurve_gpu 2665.3 | C++ lroche on this .fit 2670.6 | levmarq log 2670.6; max |gpu/C++ - 1| 0.99%  t0=60014.118601759 P=1660.9210 s slope=-0.01068 wavelength=477 nm  phase span -0.53..1.08
+UC_2023-03-19: parameters differing from UC_2023-03-08: ['slope', 't0']
+   N=448  chi2: lcurve_gpu 1551.1 | C++ lroche on this .fit 1522.4 | levmarq log 1522.4; max |gpu/C++ - 1| 0.83%  t0=60023.288105248 P=1660.9210 s slope=+0.00853 wavelength=477 nm  phase span -0.77..0.85
+UC_2024-02-06: parameters differing from UC_2023-03-08: ['slope', 't0']
+   N=1370  chi2: lcurve_gpu 2990.8 | C++ lroche on this .fit 2990.8 | levmarq log 2990.8; max |gpu/C++ - 1| 0.82%  t0=60347.225334096 P=1660.9210 s slope=-0.00130 wavelength=477 nm  phase span -0.88..1.44
+UC_2024-02-10: parameters differing from UC_2023-03-08: ['slope', 't0']
+   N=1716  chi2: lcurve_gpu 5449.6 | C++ lroche on this .fit 5338.2 | levmarq log 5338.2; max |gpu/C++ - 1| 0.83%  t0=60351.223861149 P=1660.9210 s slope=+0.00227 wavelength=477 nm  phase span -1.27..1.64
+UC_2024-02-11: parameters differing from UC_2023-03-08: ['slope', 't0']
+   N=550  chi2: lcurve_gpu 0.0 | C++ lroche on this .fit 0.0 | levmarq log 0.0; max |gpu/C++ - 1| 0.58%  t0=60352.377261103 P=1660.9210 s slope=-0.01278 wavelength=477 nm  phase span -0.35..0.64
+LS_2026-05-23: parameters differing from UC_2023-03-08: ['slope', 't0', 'wavelength']
+   N=1726  chi2: lcurve_gpu 3991.3 | C++ lroche on this .fit 3978.9 | levmarq log 2809.7; max |gpu/C++ - 1| 0.62%  t0=61184.048848004 P=1660.9210 s slope=+0.00858 wavelength=540 nm  phase span -0.77..0.27
+shared geometry: {'q': '0.43202298453640192', 'iangle': '89.196651510108495', 'r1': '0.087269922068350644', 't1': '7059.4778539911331', 't2': '9440', 'temp_disc': '12483.880497834336', 'opaque': '0', 'add_disc': '1'}

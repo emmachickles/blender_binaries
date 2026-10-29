@@ -1,0 +1,12 @@
+[j1138_pub] published g.mod geometry: opaque=0  q=0.432 i=89.02 r1=0.1007 T1=7174 K T_spot=21749 K;  chi2 on 6-night UC g stack (C++, N=5196) = 5984.5
+[j1138_pub]   mesh vs lcurve_gpu: max |d| 0.00278%
+[j1138_pub]   mesh vs C++ lroche (1 free scale): median |d| 0.109%  max 0.500%
+[j1138_pub]   visible flux shares (median): accretor 3.76%  donor 87.71%  disc+rim 7.90%  spot 0.008%
+[j1138_adopt] adopted O−C refit (F1_opq0_v2): opaque=0  q=0.432 i=89.20 r1=0.0873 T1=7059 K T_spot=25641 K;  chi2 on 6-night UC g stack (C++, N=5196) = 4640.1
+[j1138_adopt]   mesh vs lcurve_gpu: max |d| 0.00250%
+[j1138_adopt]   mesh vs C++ lroche (1 free scale): median |d| 0.162%  max 0.782%
+[j1138_adopt]   visible flux shares (median): accretor 3.07%  donor 101.22%  disc+rim 9.72%  spot 0.011%
+[j1138_opq] opaque-disc refit (F2_opq1_v2, rejected): opaque=1  q=0.432 i=88.36 r1=0.0035 T1=8155 K T_spot=25934 K;  chi2 on 6-night UC g stack (C++, N=5196) = 4706.2
+[j1138_opq]   mesh vs lcurve_gpu: max |d| 0.00002%
+[j1138_opq]   mesh + opaque flared disc (stars + disc self-occultation) vs C++ lroche (1 free scale): median |d| 0.213%  max 1.042%
+[j1138_opq]   visible flux shares (median): accretor 0.00%  donor 100.94%  disc+rim 12.21%  spot 0.024%
