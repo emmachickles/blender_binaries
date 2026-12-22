@@ -1,0 +1,20 @@
+End of file reached.
+450 lines of data read from g.dat
+
+Weighted chi**2 = 2707.53286493, wnok = 450
+Scale factor = 8399413.95265
+White dwarf's contribution = 0.000306890566678
+log10(g1 [cgs]) = 8.31578509401
+log10(g2 [cgs]) = 5.56711194039
+Vol-averaged r1 = 0.0232998663357
+Vol-averaged r2 = 0.263603823946
+Written data to g_published_vs_gdat.out
+
+--- stderr ---
+End of file reached.
+104 lines read from g_published.mod
+Number of points for star 1 (fine) = 825
+Number of points for star 2 (fine) = 18454
+Number of points for star 1 (coarse) = 825
+Number of points for star 2 (coarse) = 12724
+Number of points for the disc = 5368
